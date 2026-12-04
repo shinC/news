@@ -1,208 +1,255 @@
-미국 증시 마감 리포트 (2026년 11월 19일, 목요일)
+0. 오늘의 마감시황
 
+2026년 12월 3일(현지시간) 뉴욕증시는 3대 지수가 혼조세로 마감했다. 다우존스 산업평균지수는 51,156.87로 전일 대비 0.2% 하락하며 7거래일 연속 상승세를 마감했다. S&P 500 지수는 7,405.98(+0.06%)로 보합권에서 마감했고, 기술주 중심의 나스닥 종합지수는 24,773.02(+0.34%)로 상승했다.
 
-0. 마감시황 — 앤트로픽 상장 순간 차익실현, 3대 지수 일제히 2%대 급락
+이날 시장의 핵심 변수는 엔비디아 매도세와 인공지능(AI)이 현행 사이버보안·암호화 인프라를 위협할 수 있다는 우려였다. 엔비디아(-0.76%)는 젠슨 황 CEO가 중국 스파이로 의심되는 인물과의 연루 및 칩 수출 규제 준수 여부와 관련해 상원 은행위원회 공개 청문회에서 증언에 나서며 초당적 회의론에 직면한 여파로 하락했다. 황 CEO는 청문회에서 기밀 정보를 공유했다고 믿지 않으며 칩의 중국 불법 유출 사실을 알지 못했다고 재차 강조했다.
 
-목요일 뉴욕 증시는 3대 지수가 모두 2% 넘게 하락하며 마감했다. S&P 500은 -2.02%, 나스닥은 -2.25%, 다우존스는 -2.19%를 기록했고, 다우는 50,000선 아래로 내려왔다.
+AI 보안 리스크는 섹터별 극명한 희비를 갈랐다. 앤트로픽이 월요일 내부 클로드(Claude) 모델이 암호화의 핵심인 수학 문제를 푸는 방법을 발견했다고 밝힌 데 이어, 미 국가안보국(NSA) 등 정부 기관들이 민감 정보를 보호하는 암호화 시스템에 중대한 위협이 있다며 기업들의 즉각적인 보안 시스템 업그레이드를 경고했다. 주요 기술 기업들 역시 더 강력한 암호화 표준 도입을 촉구하는 공동 성명을 발표했다. 이 여파로 메타(-2.91%), 마이크로소프트(-1.98%), 아마존닷컴(-1.41%), 애플(-1.17%), 스페이스X(-0.81%) 등 대형 기술주와 뱅크오브아메리카(-2.08%), 제이피모간체이스(-1.29%) 등 은행주가 약세를 보였다. 암호화 우려는 가상자산 시장에도 직격탄이 되어 비트코인이 51,900달러 선(2024년 중반 이후 최저치)까지 급락했고, 스트래티지(-15.49%), 코인베이스 글로벌(-9.92%), 로빈후드(-2.94%) 등 가상자산 관련주가 동반 급락했다.
 
-이날 시장의 중심에는 사상 최대 규모로 기록된 앤트로픽(ANT)의 나스닥 상장이 있었다. 앤트로픽은 공모 물량을 늘리고 공모가를 희망 범위보다 높은 주당 83달러로 확정했으며, 이 소식에 오전장에서는 반도체주와 AI 관련주가 동반 상승했다. 나스닥은 장중 한때 2%까지 오르기도 했다.
+반면 사이버보안주와 반도체주는 강세를 보이며 나스닥 상승과 시장 전반을 지지했다. 팔로 알토 네트웍스(+14.17%), 크라우드 스트라이크 홀딩스(+13.53%), 클라우드플레어(+13.28%), 포티넷(+11.32%) 등 사이버보안주가 일제히 급등했고, Amplify Cybersecurity ETF(HACK)도 10% 이상 상승했다. 반도체 업종에서는 골드만삭스의 투자의견 상향 조정이 나온 마이크론 테크놀로지(+5.78%)를 비롯해 AMD(+7.14%), 마벨 테크놀로지 그룹(+4.89%), 인텔(+4.23%) 등이 강세를 나타냈다. 최근 역사상 최대 규모 IPO를 마친 앤트로픽(+8.28%)은 대형주 약세 흐름에 역행해 상장 후 최고가를 경신했다. 한편 세일즈포스(-4.93%)는 회계연도 4분기 실적 및 매출 가이던스가 시장 예상치를 밑돌면서 하락했다.
 
-그러나 정오 직전 앤트로픽이 공모가 대비 34% 높은 111.50달러에 첫 거래를 시작한 직후, 주요 지수는 곧바로 장중 저점으로 떨어졌다. 관련 기사는 이를 투자자들이 AI 트레이드의 정점이 된 이 순간에 차익을 실현한 것으로 보인다고 설명했다. 앤트로픽 주가는 첫 거래가 대비 10% 이상 밀렸고, 최종적으로 공모가 대비 +17.07%인 97.17달러에 마감했다.
-
-엔비디아와 마이크론은 오전 상승분을 모두 반납했고, 마이크로소프트와 메타도 하락 전환했다. AMD는 헌터브룩 캐피털이 공매도 포지션을 공개하며 중국 관련 미국 수출통제 위반 의혹을 제기한 뒤 7% 넘게 급락했다. S&P 500의 11개 섹터가 모두 크게 하락했으며, 그중 경기소비재와 헬스케어 섹터가 2% 넘게 떨어지며 하락을 주도했다. S&P 500은 6거래일 연속 하락 흐름을 이어갔다.
-
-월가의 공포지수로 불리는 VIX는 앤트로픽 거래 시작 직후 29 가까이 치솟으며 3월 이후 최고 수준을 기록했고, 이후 28 위에서 거래됐다.
-
-시장은 최근 AI에 대한 막대한 투자가 의미 있는 이익으로 이어질지에 주목하며 신중해진 상태다. 아이셰어즈 AI 이노베이션 앤 테크 액티브 ETF(BAI)는 이달 들어 10% 하락했고, 코어위브는 11월에만 16% 떨어졌다. 엔비디아는 젠슨 황 CEO의 사임 문제를 겪으며 큰 폭으로 하락한 상태다.
-
-반면 사이버보안주는 시스템 취약성과 사이버 공격 가능성에 대한 우려가 커지는 가운데 전날에 이어 강세를 이어갔다. 팔로알토 네트웍스는 예상을 웃도는 실적과 가이던스 상향으로 상승했고, 크라우드스트라이크도 올랐다.
-
-출처
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade (us_economy_news.md 마감시황 1번 원문)
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off; Dow Sinks 800 Points, S&P 500 Pacing for 6th Straight Decline (us_economy_news.md 마감시황 2번 원문)
+출처:
+- us_economy_news.md 수록 마감시황 원문 1: Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares
+- us_economy_news.md 수록 마감시황 원문 2: Dow Slips After 7 Days of Gains, Nasdaq Ticks Higher; Bitcoin Plunges on Cybersecurity Concerns
+- Yahoo Finance & Naver Finance Official
 
 
 1. 증시 정보
 
-- S&P 500: 7,175.83 (-2.02%)
-- 나스닥: 23,879.20 (-2.25%)
-- 다우존스: 49,097.06 (-2.19%)
-- VIX(변동성 지수): 장중 29 근접, 3월 이후 최고 수준
-- 미 국채 10년물 금리: 5.07%로 소폭 하락
-- 금 선물: 온스당 3,675달러 (-1.7%), 2025년 9월 이후 최저 수준
-- WTI 원유 선물: 배럴당 83.70달러 (+0.5%)
-- 비트코인: 62,800달러 (장중 고점 약 64,000달러에서 후퇴)
+주요 3대 지수 (전일 대비)
+- S&P 500: 7,405.98 (+0.06%)
+- NASDAQ: 24,773.02 (+0.34%)
+- Dow Jones: 51,156.87 (-0.2%)
 
-출처
-- 데이터 출처: Yahoo Finance & Naver Finance (us_economy_news.md 간편 시황 요약)
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off; Dow Sinks 800 Points, S&P 500 Pacing for 6th Straight Decline
+기타 주요 시장 지표 (마감시황 원문 기준)
+- 미 국채 10년물 금리: 5.07% (전일 종가와 동일)
+- 달러 인덱스(DXY): 105.02 (소폭 상승, 2025년 초 이후 최고치)
+- WTI 원유 선물: 배럴당 84.85달러 (-2.5%)
+- 금 선물: 온스당 3,780달러 (+2.8%, 2주 만의 최고치)
+- 비트코인: 51,900달러 선 (전일 고점 약 60,000달러에서 급락, 2024년 중반 이후 최저치)
+
+출처:
+- Yahoo Finance & Naver Finance Official
+- us_economy_news.md 수록 마감시황 원문 2: Dow Slips After 7 Days of Gains, Nasdaq Ticks Higher; Bitcoin Plunges on Cybersecurity Concerns
 
 
-2. 특징주 상승 이유 (거래대금 순)
+2. 특징주 상승 이유 (거래대금 순 정렬)
 
-앤트로픽(ANT) | +17.07% | 거래대금: 858.1억 달러
-- 나스닥 상장 첫날. 공모 물량을 늘리고 공모가를 희망 범위보다 높은 83달러로 확정했으며, 111.50달러에 첫 거래를 시작했다. 사상 최대 규모 IPO로 스페이스X의 기록을 넘어섰다. 첫 거래가 대비로는 10% 넘게 밀렸다.
+- 엔비디아(NVDA) | -0.76% | 거래대금: 388.9억 달러
+  젠슨 황 CEO가 중국 스파이로 의심되는 인물과의 연루 및 칩 수출 규제 준수 여부와 관련해 상원 은행위원회 공개 청문회에서 증언하며 초당적 회의론에 직면한 여파로 하락했다.
 
-인텔(INTC) | +1.92% | 거래대금: 71.0억 달러
-- 트레이딩키는 첨단 공정 로드맵과 파운드리 사업 진전에 대한 낙관론, 구조조정과 비용 절감 노력을 상승 배경으로 꼽았다. 반도체주 전반이 밀리는 가운데 상승세를 지켰다.
+- 마이크론 테크놀로지(MU) | +5.78% | 거래대금: 256.0억 달러
+  골드만삭스의 투자의견 상향 조정 소식과 반도체주 전반의 강세 속에 상승했다.
 
-팔로알토 네트웍스(PANW) | +6.42% | 거래대금: 67.9억 달러
-- 예상을 웃도는 실적 발표와 가이던스 상향. 전날 10% 급등에 이어 추가 상승했다. 시스템 취약성 및 사이버 공격 우려 속 사이버보안주 강세 흐름도 함께했다.
+- 앤트로픽(ANT) | +8.28% | 거래대금: 206.1억 달러
+  역사상 최대 규모 IPO 이후 대형 기술주 약세 흐름에 역행하며 상장 후 최고가(사상 최고가)를 경신하는 강세를 보였다.
 
-크라우드스트라이크(CRWD) | +2.71% | 거래대금: 28.6억 달러
-- 시스템 취약성과 사이버 공격 가능성에 대한 우려가 커지는 가운데 사이버보안주가 전날에 이어 강세를 보였다.
+- 샌디스크(SNDK) | +12.27% | 거래대금: 140.7억 달러
+  뚜렷한 재료 없음.
 
-씨게이트(STX) | +1.06% | 거래대금: 27.1억 달러
-- 퀴버 퀀티테이티브는 AI 및 데이터 인프라 관련주 전반의 반등을 가장 유력한 상승 요인으로 분석했다. 장중 7%대까지 올랐으나 상승폭을 대부분 반납했다.
+- AMD(어드밴스드 마이크로 디바이시스)(AMD) | +7.14% | 거래대금: 133.6억 달러
+  반도체주 전반의 동반 강세 흐름 속에 상승했다.
 
-코히런트(COHR) | +0.99% | 거래대금: 26.9억 달러
-- 뚜렷한 재료 없음
+- 애플(AAPL) | -1.17% | 거래대금: 110.4억 달러
+  정부 기관의 시급한 보안 시스템 업그레이드 경고 및 주요 기술 기업들의 암호화 표준 강화 공동 성명 이후 대형 기술주 전반에 하방 압력이 작용하며 하락했다.
 
-웨스턴 디지털(WDC) | +2.98% | 거래대금: 24.9억 달러
-- 트레이딩키는 하이퍼스케일러의 AI 인프라 투자 확대에 따른 고용량 HDD 수요와 업계 공급 부족에 따른 가격 결정력을 상승 배경으로 제시했다.
+- 테슬라(TSLA) | +0.04% | 거래대금: 99.1억 달러
+  뚜렷한 재료 없음.
 
-퀄컴(QCOM) | +1.38% | 거래대금: 21.2억 달러
-- 트레이딩키에 따르면 경영진이 자동차, IoT, PC 등 스마트폰 모뎀 외 사업 확대를 골자로 한 장기 성장 프레임워크와 매출 목표를 제시한 것이 상승 요인으로 작용했다.
+- 스페이스X(SPCX) | -0.81% | 거래대금: 93.3억 달러
+  AI 관련 사이버보안 리스크에 대한 정부 경고 및 주요 기술 기업 공동 성명 이후 대형 기술주 전반의 하방 압력 속에 하락했다.
 
-인스메드(INSM) | +20.58% | 거래대금: 20.3억 달러
-- 사노피가 인스메드 인수를 검토하고 있다는 보도가 나오며 급등했다.
+- 마이크로소프트(MSFT) | -1.98% | 거래대금: 90.9억 달러
+  NSA의 즉각적인 보안 시스템 업그레이드 경고 및 주요 기술 기업들의 암호화 표준 강화 공동 성명 이후 AI 사이버보안 리스크 우려로 하락했다.
 
-핀둬둬(PDD) | +11.04% | 거래대금: 19.2억 달러
-- 시장 예상을 웃돈 3분기 실적 발표로 급등했다.
+- 아마존닷컴(AMZN) | -1.41% | 거래대금: 88.5억 달러
+  NSA의 보안 시스템 업그레이드 경고 및 주요 기술 기업 공동 성명 이후 대형 기술주 전반의 약세 속에 하락했다.
 
-모더나(MRNA) | +1.29% | 거래대금: 16.2억 달러
-- 뚜렷한 재료 없음
+- 팔로 알토 네트웍스(PANW) | +14.17% | 거래대금: 85.6억 달러
+  NSA의 보안 시스템 업그레이드 경고 등 AI 관련 사이버보안 리스크 부각에 따른 사이버보안주 전반의 급등세 속에 상승했다.
 
-셰브론(CVX) | +0.34% | 거래대금: 14.9억 달러
-- 뚜렷한 재료 없음 (다우 구성 종목 중 유일하게 상승권을 유지했다)
+- 알파벳 Class A(GOOGL) | +0.03% | 거래대금: 79.7억 달러
+  뚜렷한 재료 없음.
 
-클라우드플레어(NET) | +0.92% | 거래대금: 14.1억 달러
-- 뚜렷한 재료 없음
+- 스트래티지(MSTR) | -15.49% | 거래대금: 66.8억 달러
+  AI 사이버보안 우려 고조로 비트코인이 52,000달러선 아래(51,900달러)로 급락하면서 비트코인 대량 보유 기업인 스트래티지 주가도 급락했다.
 
-옥타(OKTA) | +5.75% | 거래대금: 12.6억 달러
-- 디지털 인프라 취약성에 대한 우려 속에 주가가 랠리를 보였다는 보도가 있었다.
+- 메타(META) | -2.91% | 거래대금: 62.6억 달러
+  NSA의 보안 시스템 업그레이드 경고 및 주요 기술 기업들의 암호화 표준 강화 공동 성명 이후 대형 기술주 전반에 하방 압력이 작용하며 하락했다.
 
-출처
-- [Why Anthropic Stock Is Up (and Down) Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-down-today-184502049.html)
-- [ANT update: Anthropic stock opens higher in Nasdaq debut - Fast Company](https://www.fastcompany.com/91645598/anthropic-ipo-what-time-trading-start-stock-price-live-update)
-- [Intel Corp Stock (INTC) Moved Up by 7.21% on Nov 19 - TradingKey](https://www.tradingkey.com/news/market-movers/262313409-market-movers-intc-20261119)
-- [Why Intel Stock Is Gaining Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-intel-stock-gaining-today-165901744.html)
-- [Palo Alto Networks Inc Stock (PANW) Moved Up by 6.38% on Nov 19 - TradingKey](https://www.tradingkey.com/news/market-movers/262313411-market-movers-panw-20261119)
-- [CrowdStrike Holdings Inc Stock (CRWD) Moved Up by 7.24% on Nov 19 - TradingKey](https://www.tradingkey.com/news/market-movers/262313548-market-movers-crwd-20261119)
-- [Why Seagate Technology (STX) Stock Is Up Today - Quiver Quantitative](https://www.quiverquant.com/news/Why+Seagate+Technology+%28STX%29+Stock+Is+Up+Today)
-- [Western Digital Corp Stock (WDC) Moved Up by 3.38% on Nov 19 - TradingKey](https://www.tradingkey.com/news/market-movers/262313759-market-movers-wdc-20261119)
-- [Qualcomm Inc Stock (QCOM) Moved Up by 3.81% on Nov 19 - TradingKey](https://www.tradingkey.com/news/market-movers/262313573-market-movers-qcom-20261119)
-- [Sanofi Reportedly Gears Up For The Biggest Biotech Deal In Years - Investor's Business Daily](https://www.investors.com/news/technology/insmed-stock-sanofi-takeover-deal-rumor/)
-- [Insmed Soars 18% on Report That Sanofi Is Weighing a Takeover - TIKR.com](https://www.tikr.com/blog/insmed-soars-18-on-report-that-sanofi-is-weighing-a-takeover?)
-- [PDD Holdings Soars 9% on Forecast-Beating Third-Quarter Earnings - TIKR.com](https://www.tikr.com/blog/pdd-holdings-soars-6-on-forecast-beating-third-quarter-earnings?ref=yahoofinance&tlnk=yf-261119-jjgxjmv9)
-- [Why PDD Holdings stock is up today - TradingView](https://www.tradingview.com/news/stockstory:7104f116c094b:0-why-pdd-holdings-stock-is-up-today/)
-- [Okta Stock Rallies Amid Concerns Over Digital Infrastructure Vulnerability - Benzinga](https://www.benzinga.com/trading-ideas/movers/26/11/63407584/okta-stock-rallies-amid-concerns-over-digital-infrastructure-vulnerability)
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off (us_economy_news.md 마감시황 2번 원문)
+- 인텔(INTC) | +4.23% | 거래대금: 62.2억 달러
+  반도체주 전반의 동반 강세 흐름 속에 상승했다.
+
+- 크라우드 스트라이크 홀딩스(CRWD) | +13.53% | 거래대금: 59.7억 달러
+  NSA의 암호화 경고로 사이버보안주 전반이 강세를 보이면서 급등했다.
+
+- 마벨 테크놀로지 그룹(MRVL) | +4.89% | 거래대금: 57.6억 달러
+  반도체주 전반의 동반 강세 흐름 속에 상승했다.
+
+- 브로드컴(AVGO) | +1.09% | 거래대금: 50.9억 달러
+  뚜렷한 재료 없음.
+
+- 스노우플레이크(SNOW) | -5.07% | 거래대금: 47.9억 달러
+  뚜렷한 재료 없음.
+
+- 세일즈포스(CRM) | -4.93% | 거래대금: 43.8억 달러
+  회계연도 4분기 실적 및 매출 가이던스가 시장 예상치를 밑돌면서 하락했다.
+
+- IBM(IBM) | +8.71% | 거래대금: 36.3억 달러
+  암호화 관련 우려(encryption jitters)가 부각되면서 급등했다.
+
+- 클라우드플레어(NET) | +13.28% | 거래대금: 35.5억 달러
+  NSA의 보안 시스템 업그레이드 경고 이후 사이버보안주 전반의 급등세 속에 상승했다.
+
+- 시스코 시스템즈(CSCO) | +7.51% | 거래대금: 34.7억 달러
+  뚜렷한 재료 없음.
+
+- 네비우스 그룹(NBIS) | +12.25% | 거래대금: 33.2억 달러
+  뚜렷한 재료 없음.
+
+- 아이온큐(IONQ) | +20.32% | 거래대금: 27.0억 달러
+  뚜렷한 재료 없음.
+
+- 코인베이스 글로벌(COIN) | -9.92% | 거래대금: 23.9억 달러
+  사이버보안 우려 고조로 비트코인 등 암호화폐가 급락하면서 가상자산 관련주 동반 약세 속에 하락했다.
+
+- SK하이닉스 ADR(SKHY) | +6.88% | 거래대금: 23.6억 달러
+  뚜렷한 재료 없음.
+
+- 로빈후드(HOOD) | -2.94% | 거래대금: 22.6억 달러
+  비트코인 등 암호화폐 급락에 따른 가상자산 관련주 동반 약세 속에 하락했다.
+
+- 뱅크오브아메리카(BAC) | -2.08% | 거래대금: 18.3억 달러
+  NSA의 보안 시스템 업그레이드 경고 이후 기술주와 함께 은행주 전반이 약세를 보이며 하락했다.
+
+- 제이피모간체이스(JPM) | -1.29% | 거래대금: 18.0억 달러
+  NSA의 보안 시스템 업그레이드 경고 이후 기술주와 함께 은행주 전반이 약세를 보이며 하락했다.
+
+- 바이오젠(BIIB) | +18.71% | 거래대금: 17.4억 달러
+  전신 루푸스 임상 지표 미달에도 피부 루푸스(skin lupus) 임상 3상에서 긍정적 결과를 발표했다는 소식에 급등했다.
+
+- 포티넷(FTNT) | +11.32% | 거래대금: 17.2억 달러
+  AI 사이버보안 리스크 부각에 따른 사이버보안주 전반의 급등세 속에 상승했다.
+
+- NXP 세미콘덕터(NXPI) | +8.85% | 거래대금: 14.6억 달러
+  뚜렷한 재료 없음.
+
+- F5(FFIV) | +18.14% | 거래대금: 11.0억 달러
+  양자내성보안(post-quantum security) 추진 소식 속에 급등했다.
+
+- 모놀리식 파워 시스템즈(MPWR) | +6.31% | 거래대금: 10.6억 달러
+  뚜렷한 재료 없음.
+
+- 넷스코프(NTSK) | +30.76% | 거래대금: 10.2억 달러
+  시장 예상치를 웃도는 분기 실적과 가이던스 상향(beat-and-raise) 발표에 급등했다.
+
+출처:
+- Around Prague (MU): https://aroundprague.cz/en/news/us/why-is-micron-stock-up-today-shares-jump-6-6-to-766-93-as-goldman-sachs
+- Around Prague (ANT): https://aroundprague.cz/en/news/us/why-is-anthropic-stock-up-today-shares-jump-9-to-121-88-and-climb-back-above
+- Yahoo Finance (ANT): https://finance.yahoo.com/markets/stocks/article/anthropic-stock-eyes-an-all-time-high-100233168.html
+- Around Prague (MSTR): https://aroundprague.cz/en/news/us/why-is-mstr-stock-down-today-strategy-shares-drop-11-5-to-74-30-as-bitcoin
+- Around Prague (CRWD): https://aroundprague.cz/en/news/us/why-is-crowdstrike-stock-up-today-shares-jump-16-to-277-60-as-nsa-encryption
+- Yahoo Finance (IBM): https://finance.yahoo.com/markets/stocks/articles/ibm-jumps-7-encryption-jitters-155449151.html
+- TIKR.com (BIIB): https://www.tikr.com/blog/biogen-soars-15-on-skin-lupus-win-despite-systemic-misses-investigator-sees-potential-to-transform-the-treatment?ref=yahoofinance&tlnk=yf-261203-rhr29vr4
+- Seeking Alpha (FFIV): https://seekingalpha.com/news/4679173-f5-shares-surge-16-amid-post-quantum-security-push
+- TIKR.com (NTSK): https://www.tikr.com/blog/netskope-soars-30-on-beat-and-raise-quarter-ceo-says-its-right-at-the-epicenter?ref=tikrblog
+- us_economy_news.md 수록 마감시황 원문 1, 2
 
 
 3. 한줄 요약평
 
-사상 최대 IPO인 앤트로픽의 상장이 오히려 AI 트레이드의 차익실현 신호가 되며 3대 지수가 2%대 급락했고, 사이버보안과 인수합병·실적 재료가 있는 일부 종목만 상승했다.
+엔비디아 청문회 악재와 AI 암호화 위협 경고로 빅테크·은행·가상자산주가 흔들렸으나, 사이버보안주와 반도체주의 강세가 나스닥 상승을 이끌었다.
 
 
-4. 경제 지표 및 거시 경제
+4. 경제 지표 및 거시 경제 (고용, 물가, 금리)
 
-- 미 국채 10년물 금리는 5.07%로 소폭 하락했다.
-- 금 선물은 1.7% 내린 온스당 3,675달러로, 수개월간 이어진 하락세를 연장하며 2025년 9월 이후 최저 수준을 기록했다.
-- WTI 원유 선물은 0.5% 오른 배럴당 83.70달러를 기록했다.
-- 비트코인은 장중 고점인 약 64,000달러에서 내려와 62,800달러에 거래됐다.
+- 연준(Fed) 금리 정책 전망: 연준은 12월 9일 차기 통화정책 회의를 열고 금리를 결정할 예정이다. 현재 연방기금 목표 금리는 3.75%~4% 범위이며, 연방기금 금리 선물 시장은 연준이 인플레이션 억제를 위해 금리를 25bp(0.25%p) 인상할 확률을 약 92%로 반영하고 있다.
+- 고용 지표 대기: 시장은 12월 4일(금요일) 발표될 11월 고용보고서(payrolls report)를 주시하고 있다. 해당 고용 지표는 다음 주 연준의 금리 결정 및 인상 폭에 대한 시장의 기대에 영향을 미칠 전망이다.
+- 채권·외환·원자재: 미 국채 10년물 금리는 5.07%로 보합을 유지했고, 달러 인덱스는 105.02로 2025년 초 이후 최고치로 올라섰다. WTI 원유 선물은 2.5% 하락한 배럴당 84.85달러를 기록했으며, 금 선물은 2.8% 상승한 온스당 3,780달러로 2주 만의 최고치를 기록했다.
 
-출처
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off; Dow Sinks 800 Points, S&P 500 Pacing for 6th Straight Decline (us_economy_news.md 마감시황 2번 원문)
+출처:
+- us_economy_news.md 수록 마감시황 원문 1: Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares
+- us_economy_news.md 수록 마감시황 원문 2: Dow Slips After 7 Days of Gains, Nasdaq Ticks Higher; Bitcoin Plunges on Cybersecurity Concerns
 
 
 5. 투자자 동향 및 시장 분위기
 
-- VIX는 앤트로픽 거래 시작 직후 투자자들이 기술주에서 빠져나가면서 29 가까이 올라 3월 이후 최고치를 기록했다.
-- 최근 주식시장은 수년간 증시를 연이은 사상 최고치로 끌어올린 AI 주도 상승의 지속 가능성에 대한 우려 속에 큰 타격을 받고 있으며, S&P 500은 6거래일 연속 하락 흐름을 보였다.
-- 시장은 AI 인프라 구축에 대한 막대한 지출이 의미 있는 이익으로 이어질지에 주목하며 AI에 대해 더 신중해진 상태다. BAI ETF는 이달 10% 하락했고, 코어위브는 11월 들어 16% 하락했다.
+- 시장은 11월 고용보고서와 12월 9일 연준의 금리 결정을 앞두고 경계심을 유지하는 가운데, AI 암호화 위협이라는 돌발 변수에 따라 섹터별 자금 이동이 뚜렷하게 나타났다.
+- 안전자산 성격의 금 선물이 2.8% 상승하며 2주 만에 최고치를 기록한 반면, 암호화폐 및 가상자산 관련주와 대형 기술주, 은행주에는 매도세가 집중됐다. 반면 사이버보안주와 비(非)엔비디아 반도체주에는 강한 매수세가 유입됐다.
 
-출처
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off
+출처:
+- us_economy_news.md 수록 마감시황 원문 1, 2
 
 
 6. 섹터별(산업별) 뉴스
 
-반도체
-- 앤트로픽의 공모가 상향 확정 소식에 오전장에서 반도체주가 상승했으나 이후 상승분을 반납했다. 아이셰어즈 반도체 ETF(SOXX)는 1% 넘게 하락했고, 브로드컴, 마벨, 마이크론이 모두 밀렸다. 인텔은 상승했다.
-- AMD는 장 초반 급등했으나, 공매도 기관 헌터브룩 캐피털이 공매도 포지션을 공개하며 중국 관련 수출통제 위반 의혹을 제기한 뒤 7.72% 급락 마감했다.
-- 엔비디아는 장중 5% 가까이 올랐다가 -3.3%로 마감했다. 젠슨 황의 CEO 사임으로 이어진 사생활 관련 폭로 이후 2주도 안 돼 주가가 20% 가까이 하락했으며, 이번 주 견조한 실적 발표도 주가를 끌어올리지 못했다.
+- 사이버보안: 앤트로픽 내부 클로드 모델의 암호화 핵심 수학 문제 해법 발견 발표 이후, NSA 등 정부 기관이 기업들에 시급한 보안 시스템 업그레이드를 경고하면서 섹터 전반이 폭등했다. 팔로 알토 네트웍스(+14.17%), 크라우드 스트라이크 홀딩스(+13.53%), 클라우드플레어(+13.28%), 포티넷(+11.32%) 등이 급등했고, Amplify Cybersecurity ETF(HACK)도 10% 이상 올랐다. 양자내성보안을 추진한 F5(+18.14%)와 호실적 및 가이던스를 상향한 넷스코프(+30.76%)도 강세를 보였다.
+- 반도체: 엔비디아(-0.76%)가 젠슨 황 CEO의 상원 청문회 증언 여파로 하락한 반면, 마이크론 테크놀로지(+5.78%), AMD(+7.14%), 마벨 테크놀로지 그룹(+4.89%), 인텔(+4.23%) 등 여타 반도체주들은 동반 상승하며 증시를 지지했다.
+- 빅테크 및 소프트웨어: 주요 기술 기업들이 암호화 표준 강화를 촉구하는 공동 성명을 내놓은 가운데 메타(-2.91%), 마이크로소프트(-1.98%), 아마존닷컴(-1.41%), 애플(-1.17%), 스페이스X(-0.81%) 등이 하락했다. 세일즈포스(-4.93%)는 4분기 가이던스 부진으로 약세를 보였다. 반면 최근 IPO를 마친 앤트로픽(+8.28%)은 상장 후 최고가를 경신했다.
+- 가상자산: 암호화 보안 우려 고조로 비트코인이 51,900달러 선까지 급락하면서 스트래티지(-15.49%), 코인베이스 글로벌(-9.92%), 로빈후드(-2.94%) 등 관련주가 큰 폭으로 하락했다.
+- 금융(은행): AI 보안 시스템 업그레이드 경고 이후 뱅크오브아메리카(-2.08%), 제이피모간체이스(-1.29%) 등 주요 은행주도 동반 하락했다.
+- 바이오·헬스케어: 바이오젠(+18.71%)이 전신 루푸스 지표 미달에도 피부 루푸스 임상 3상에서 긍정적 결과를 얻었다는 소식에 급등했다.
 
-빅테크
-- 마이크로소프트, 메타, 아마존, 알파벳, 애플, 테슬라 등 대형 기술주가 일제히 하락했다. 스페이스X도 하락했다.
-
-사이버보안
-- 시스템 취약성과 사이버 공격 가능성에 대한 우려가 커지며 사이버보안주가 전날에 이어 강세를 보였다. 팔로알토 네트웍스는 호실적과 가이던스 상향으로 상승했고, 크라우드스트라이크도 올랐다.
-
-헬스케어 및 소비재
-- 경기소비재와 헬스케어 섹터가 2% 넘게 하락하며 S&P 500 섹터 중 낙폭이 가장 컸다.
-- 유나이티드헬스와 나이키가 각각 약 5% 하락하며 다우 하락을 주도했다.
-- 월마트는 시장 예상에 부합하는 분기 실적을 발표하고 연간 전망을 상향했으나 1% 하락했다.
-- 인스메드는 사노피의 인수 검토 보도에 20.58% 급등했다.
-
-에너지
-- 다우 구성 종목 중 셰브론만 상승권을 유지했다.
-
-출처
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off (us_economy_news.md 마감시황 2번 원문)
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade (us_economy_news.md 마감시황 1번 원문)
-- [Nvidia's Third-Quarter Earnings, Outlook Top Wall Street Expectations - Investopedia](https://www.investopedia.com/nvidia-stock-rises-after-fy27-q3-revenue-net-profit-beat-expectations-nvda-earnings-12258779)
-- [Sanofi Reportedly Gears Up For The Biggest Biotech Deal In Years - Investor's Business Daily](https://www.investors.com/news/technology/insmed-stock-sanofi-takeover-deal-rumor/)
+출처:
+- us_economy_news.md 수록 마감시황 원문 1, 2
+- Seeking Alpha (FFIV): https://seekingalpha.com/news/4679173-f5-shares-surge-16-amid-post-quantum-security-push
+- TIKR.com (NTSK): https://www.tikr.com/blog/netskope-soars-30-on-beat-and-raise-quarter-ceo-says-its-right-at-the-epicenter?ref=tikrblog
+- TIKR.com (BIIB): https://www.tikr.com/blog/biogen-soars-15-on-skin-lupus-win-despite-systemic-misses-investigator-sees-potential-to-transform-the-treatment?ref=yahoofinance&tlnk=yf-261203-rhr29vr4
 
 
-7. 월가의 시각
+7. 월가의 시각 및 향후 일정
 
-- 보가트 웰스의 알렉스 스펜서 CIO는 "이번 상장은 기술 섹터에 결정적인 시험대가 될 수밖에 없었다. 특히 엔비디아 관련 헤드라인 이후 앤트로픽이 AI 트레이드의 새로운 상징이 될 수 있다"며 "처리하고 소화해야 할 것이 많고, 이것이 불확실성과 변동성의 시기로 이어지고 있다"고 말했다. 또한 "열기가 들어오는 순간은 랠리에 매도하고 차익을 실현하기 좋은 때"라고 덧붙였다.
-- 베어드의 테드 모턴슨 기술 전략가는 앤트로픽의 첫날 움직임을 카지노에 비유하며 "오늘은 중요하지 않다. 그들의 여정에서 눈 깜짝할 순간에 불과하다. 중요한 이벤트이지만 밸류에이션을 결정하는 것은 향후 3년을 어떻게 헤쳐나가느냐"라고 평가했다.
+- 월가의 시각: 인프라스트럭처 캐피털 어드바이저스(Infrastructure Capital Advisors) CEO 제이 해트필드(Jay Hatfield)는 "시장의 방향을 결정할 것은 대부분 연준이다. 산타클로스는 죽었다. 워시(Warsh)가 새로운 산타클로스이며, 그가 회초리와 석탄을 줄지 선물을 가져다줄지 지켜봐야 한다"고 언급했다.
+- 향후 일정:
+  12월 4일(금): 미국 11월 고용보고서(payrolls report) 발표
+  12월 9일: 연준(Fed) 차기 기준금리 결정
 
-출처
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade (us_economy_news.md 마감시황 1번 원문)
+출처:
+- us_economy_news.md 수록 마감시황 원문 1, 2
 
 
-8. 인포그래픽 작성용 특징주 요약 (테마별)
+8. 인포그래픽 작성용 특징주 요약
 
-AI 신규 상장
-- 앤트로픽(ANT) | +17.07% | 858.1억 달러 | 사상 최대 IPO, 공모가 83달러 대비 상승 마감
+[M7]
+- 엔비디아(NVDA) | -0.76% | 388.9억 달러 | 젠슨 황 CEO 상원 청문회 증언 및 초당적 회의론 직면
+- 애플(AAPL) | -1.17% | 110.4억 달러 | AI 사이버보안 경고 및 빅테크 공동 성명 이후 대형주 하방 압력
+- 테슬라(TSLA) | +0.04% | 99.1억 달러 | 뚜렷한 재료 없음
+- 마이크로소프트(MSFT) | -1.98% | 90.9억 달러 | NSA 보안 업그레이드 경고 및 AI 사이버보안 리스크 우려
+- 아마존닷컴(AMZN) | -1.41% | 88.5억 달러 | NSA 보안 업그레이드 경고 이후 대형 기술주 전반 약세
+- 알파벳 Class A(GOOGL) | +0.03% | 79.7억 달러 | 뚜렷한 재료 없음
+- 메타(META) | -2.91% | 62.6억 달러 | NSA 보안 업그레이드 경고 및 AI 사이버보안 리스크 우려
 
-M7
-- 엔비디아(NVDA) | -3.3% | 465.1억 달러 | 장중 5% 가까이 올랐다가 상승분 반납
-- 마이크로소프트(MSFT) | -1.78% | 143.9억 달러 | 오전 상승분 반납, 빅테크 동반 약세
-- 애플(AAPL) | -0.92% | 139.2억 달러 | 빅테크 동반 약세
-- 아마존(AMZN) | -3.87% | 136.2억 달러 | 빅테크 동반 약세
-- 알파벳 A(GOOGL) | -3.46% | 135.4억 달러 | 빅테크 동반 약세
-- 테슬라(TSLA) | -2.43% | 96.1억 달러 | 빅테크 동반 약세
-- 메타(META) | -3.27% | 91.5억 달러 | 오전 상승분 반납, 빅테크 동반 약세
+[사이버보안 및 암호화]
+- 팔로 알토 네트웍스(PANW) | +14.17% | 85.6억 달러 | NSA 보안 시스템 업그레이드 경고에 따른 사이버보안주 급등
+- 크라우드 스트라이크 홀딩스(CRWD) | +13.53% | 59.7억 달러 | NSA 암호화 경고로 사이버보안주 동반 강세
+- IBM(IBM) | +8.71% | 36.3억 달러 | 암호화 우려 부각 속에 급등
+- 클라우드플레어(NET) | +13.28% | 35.5억 달러 | NSA 보안 경고 이후 사이버보안주 동반 급등
+- 포티넷(FTNT) | +11.32% | 17.2억 달러 | AI 사이버보안 리스크 부각에 따른 사이버보안주 강세
+- F5(FFIV) | +18.14% | 11.0억 달러 | 양자내성보안 추진 소식에 급등
+- 넷스코프(NTSK) | +30.76% | 10.2억 달러 | 시장 예상치 상회 분기 실적 및 가이던스 상향
 
-반도체
-- AMD(AMD) | -7.72% | 350.6억 달러 | 헌터브룩 공매도 및 중국 수출통제 위반 의혹 제기
-- 마이크론(MU) | -2.1% | 246.7억 달러 | 오전 상승분 반납
-- 인텔(INTC) | +1.92% | 71.0억 달러 | 파운드리·공정 로드맵 낙관론
-- 퀄컴(QCOM) | +1.38% | 21.2억 달러 | 비스마트폰 사업 중심 장기 성장 목표 제시
+[반도체]
+- 마이크론 테크놀로지(MU) | +5.78% | 256.0억 달러 | 골드만삭스 투자의견 상향 및 반도체주 강세
+- AMD(어드밴스드 마이크로 디바이시스)(AMD) | +7.14% | 133.6억 달러 | 반도체주 전반의 동반 강세
+- 인텔(INTC) | +4.23% | 62.2억 달러 | 반도체주 전반의 동반 강세
+- 마벨 테크놀로지 그룹(MRVL) | +4.89% | 57.6억 달러 | 반도체주 전반의 동반 강세
 
-스토리지
-- 씨게이트(STX) | +1.06% | 27.1억 달러 | AI·데이터 인프라주 반등
-- 웨스턴 디지털(WDC) | +2.98% | 24.9억 달러 | AI 인프라용 고용량 HDD 수요
+[AI 및 소프트웨어]
+- 앤트로픽(ANT) | +8.28% | 206.1억 달러 | 대형주 약세에 역행하며 IPO 이후 최고가 경신
+- 세일즈포스(CRM) | -4.93% | 43.8억 달러 | 회계연도 4분기 실적 및 매출 가이던스 예상치 하회
 
-사이버보안
-- 팔로알토 네트웍스(PANW) | +6.42% | 67.9억 달러 | 호실적 및 가이던스 상향
-- 크라우드스트라이크(CRWD) | +2.71% | 28.6억 달러 | 사이버 공격 우려 속 보안주 강세
-- 옥타(OKTA) | +5.75% | 12.6억 달러 | 디지털 인프라 취약성 우려 속 랠리
+[가상자산 관련주]
+- 스트래티지(MSTR) | -15.49% | 66.8억 달러 | 사이버보안 우려에 따른 비트코인 51,900달러 선 급락 여파
+- 코인베이스 글로벌(COIN) | -9.92% | 23.9억 달러 | 비트코인 등 암호화폐 급락에 따른 동반 하락
+- 로빈후드(HOOD) | -2.94% | 22.6억 달러 | 암호화폐 급락에 따른 가상자산 관련주 약세
 
-바이오·헬스케어
-- 인스메드(INSM) | +20.58% | 20.3억 달러 | 사노피 인수 검토 보도
-- 유나이티드헬스(UNH) | -5.55% | 64.2억 달러 | 다우 하락 주도
+[금융(은행)]
+- 뱅크오브아메리카(BAC) | -2.08% | 18.3억 달러 | NSA 보안 시스템 업그레이드 경고 이후 은행주 동반 약세
+- 제이피모간체이스(JPM) | -1.29% | 18.0억 달러 | NSA 보안 시스템 업그레이드 경고 이후 은행주 동반 약세
 
-중국 이커머스
-- 핀둬둬(PDD) | +11.04% | 19.2억 달러 | 예상 상회 3분기 실적
+[바이오·헬스케어]
+- 바이오젠(BIIB) | +18.71% | 17.4억 달러 | 전신 루푸스 지표 미달에도 피부 루푸스 임상 3상 긍정적 결과
 
-출처
-- us_economy_news.md 거래대금 상위 100 표 및 특징주 관련 뉴스
-- Stock Market Today: Major Indexes Plunge as Anthropic IPO Fails to Stem Broad Sell-Off (us_economy_news.md 마감시황 2번 원문)
-- Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade (us_economy_news.md 마감시황 1번 원문)
+출처:
+- Yahoo Finance & Naver Finance Official
+- us_economy_news.md 수록 마감시황 원문 1, 2 및 개별 종목 뉴스

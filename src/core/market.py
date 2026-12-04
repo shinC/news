@@ -149,7 +149,7 @@ def fetch_top_stocks_naver_us(limit: int = 100) -> list:
     네이버 증권(https://stock.naver.com/market/stock/usa/stocklist/priceTop) API를 호출하여
     미국 주식 거래대금 상위 종목을 수집합니다.
     """
-    url = f"https://stock.naver.com/api/foreign/market/stock/global?nation=USA&tradeType=ALL&orderType=priceTop&startIdx=0&pageSize={limit}"
+    url = f"https://stock.naver.com/api/stockSecurity/individual-stocks/v1/foreign?sortType=tradingValue&nationType=USA&index=0&size={limit}"
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
         'Referer': 'https://stock.naver.com/market/stock/usa/stocklist/priceTop'
@@ -158,16 +158,22 @@ def fetch_top_stocks_naver_us(limit: int = 100) -> list:
         logger.info(f"네이버 증권 미국 주식 거래대금 상위 API 호출 중 (limit={limit})...")
         res = requests.get(url, headers=headers, timeout=10)
         res.raise_for_status()
-        items = res.json()
+        data = res.json()
+        items = data.get("items", []) if isinstance(data, dict) else data
+
+        def _to_float(val) -> float:
+            if val is None or val == "":
+                return 0.0
+            return float(str(val).replace(",", ""))
 
         stocks = []
         for item in items:
             ticker = item.get("symbolCode", "").replace('.', '-')
             # 한글명 우선, 없을 경우 영문명 또는 티커 사용
-            name = item.get("koreanCodeName") or item.get("englishCodeName") or ticker
-            price = round(float(item.get("closePrice") or item.get("currentPrice") or 0), 2)
-            change_pct = round(float(item.get("fluctuationsRatio") or 0), 2)
-            trading_value = float(item.get("accumulatedTradingValue") or 0)
+            name = item.get("itemName") or item.get("koreanCodeName") or item.get("englishCodeName") or ticker
+            price = round(_to_float(item.get("currentPrice") or item.get("closePrice")), 2)
+            change_pct = round(_to_float(item.get("changeRate") if item.get("changeRate") is not None else item.get("fluctuationsRatio")), 2)
+            trading_value = _to_float(item.get("tradingValue") if item.get("tradingValue") is not None else item.get("accumulatedTradingValue"))
 
             stocks.append({
                 "ticker": ticker,
