@@ -4,257 +4,194 @@ US Economy & Business News Report
 > 데이터 출처: Yahoo Finance & Naver Finance Official
 
 주요 3대 지수 (전일 대비)
-- S&P 500: 7405.98 (+0.06%)
-- NASDAQ: 24773.02 (+0.34%)
-- Dow Jones: 51156.87 (-0.2%)
+- S&P 500: 7418.97 (-0.16%)
+- NASDAQ: 25090.63 (-0.38%)
+- Dow Jones: 50481.92 (-0.11%)
 
 거래대금 기준 특징주 상위 100 (거래대금 순)
 > 참고: 거래대금 상위 100개 종목 중 상승률 상위 20개 및 거래대금 상위 20개 종목에 대해 관련 뉴스를 검색하여 표 아래에 제공합니다.
 
 | 순위 | 종목명 | 심볼 | 현재가 | 등락률(%) | 거래대금(대략) |
 |---|---|---|---|---|---|
-| 1 | 엔비디아 | NVDA | $150.57 | -0.76% | 397.2억 달러 |
-| 2 | 마이크론 테크놀로지 | MU | $761.1 | +5.78% | 264.5억 달러 |
-| 3 | 앤트로픽 | ANT | $121.04 | +8.28% | 213.7억 달러 |
-| 4 | 샌디스크 | SNDK | $101.12 | +12.27% | 151.4억 달러 |
-| 5 | AMD(어드밴스드 마이크로 디바이시스) | AMD | $490.43 | +7.14% | 136.6억 달러 |
-| 6 | 애플 | AAPL | $346.85 | -1.17% | 116.2억 달러 |
-| 7 | 테슬라 | TSLA | $424.76 | +0.04% | 106.4억 달러 |
-| 8 | 스페이스X | SPCX | $138.74 | -0.81% | 95.9억 달러 |
-| 9 | 마이크로소프트 | MSFT | $467.11 | -1.98% | 95.4억 달러 |
-| 10 | 팔로 알토 네트웍스 | PANW | $461.91 | +14.17% | 93.0억 달러 |
-| 11 | 아마존닷컴 | AMZN | $258.78 | -1.41% | 89.8억 달러 |
-| 12 | 알파벳 Class A | GOOGL | $291.71 | +0.03% | 80.8억 달러 |
-| 13 | 스트래티지 | MSTR | $70.96 | -15.49% | 68.7억 달러 |
-| 14 | 메타 | META | $627.51 | -2.91% | 66.2억 달러 |
-| 15 | 인텔 | INTC | $63.06 | +4.23% | 63.2억 달러 |
-| 16 | 크라우드 스트라이크 홀딩스 | CRWD | $271.62 | +13.53% | 62.4억 달러 |
-| 17 | 마벨 테크놀로지 그룹 | MRVL | $161.45 | +4.89% | 58.3억 달러 |
-| 18 | 브로드컴 | AVGO | $344.08 | +1.09% | 56.8억 달러 |
-| 19 | 스노우플레이크 | SNOW | $283.61 | -5.07% | 49.1억 달러 |
-| 20 | 세일즈포스 | CRM | $182.88 | -4.93% | 44.4억 달러 |
-| 21 | 알파벳 Class C | GOOG | $287.74 | -0.26% | 42.0억 달러 |
-| 22 | 로켓 컴퍼니스 | RKT | $14.9 | -4.36% | 40.5억 달러 |
-| 23 | 클라우드플레어 | NET | $373.65 | +13.23% | 37.4억 달러 |
-| 24 | 시스코 시스템즈 | CSCO | $109.06 | +7.51% | 37.2억 달러 |
-| 25 | IBM | IBM | $274.67 | +8.71% | 37.0억 달러 |
-| 26 | 일라이 릴리 | LLY | $1390.95 | -1.39% | 36.9억 달러 |
-| 27 | TSMC ADR | TSM | $376.05 | +1.47% | 36.3억 달러 |
-| 28 | 네비우스 그룹 | NBIS | $114.85 | +12.25% | 34.3억 달러 |
-| 29 | 블룸 에너지 | BE | $227.18 | +0.62% | 29.9억 달러 |
-| 30 | 오라클 | ORCL | $107.69 | +0.47% | 28.9억 달러 |
-| 31 | 팔란티어 테크놀로지스 | PLTR | $181.77 | -1.13% | 28.2억 달러 |
-| 32 | 델테크놀로지 | DELL | $376.18 | +5.33% | 27.9억 달러 |
-| 33 | 아이온큐 | IONQ | $34.64 | +20.32% | 27.4억 달러 |
-| 34 | 코어위브 | CRWV | $54.62 | +4.82% | 25.8억 달러 |
-| 35 | 루멘텀 홀딩스 | LITE | $612.64 | +4.31% | 25.7억 달러 |
-| 36 | 씨게이트 | STX | $581.69 | +0.75% | 25.0억 달러 |
-| 37 | SK하이닉스 ADR | SKHY | $140.42 | +6.88% | 24.9억 달러 |
-| 38 | 서비스나우 | NOW | $87.75 | -2.54% | 24.8억 달러 |
-| 39 | 램 리서치 | LRCX | $210.94 | +5.94% | 24.7억 달러 |
-| 40 | 유나이티드헬스 그룹 | UNH | $362.97 | +1.04% | 24.6억 달러 |
-| 41 | 코인베이스 글로벌 | COIN | $97.38 | -9.92% | 24.5억 달러 |
-| 42 | ASML 홀딩 ADR | ASML | $1368.22 | +4.33% | 24.2억 달러 |
-| 43 | 비자 | V | $430.33 | -0.64% | 24.0억 달러 |
-| 44 | GE 버노바 | GEV | $841.39 | +2.7% | 23.9억 달러 |
-| 45 | 로빈후드 | HOOD | $73.2 | -2.94% | 22.9억 달러 |
-| 46 | 코스트코 홀세일 | COST | $1095.26 | +0.46% | 22.1억 달러 |
-| 47 | 지스케일러 | ZS | $302.75 | +14.27% | 21.0억 달러 |
-| 48 | 어플라이드 머티어리얼즈 | AMAT | $344.08 | +3.88% | 20.6억 달러 |
-| 49 | 캐터필러 | CAT | $596.11 | +1.7% | 20.5억 달러 |
-| 50 | 아리스타 네트웍스 | ANET | $201.15 | +1.14% | 20.5억 달러 |
-| 51 | 버크셔 해서웨이 Class B | BRK B | $574.46 | -0.26% | 20.4억 달러 |
-| 52 | 인스메드 | INSM | $170.5 | -0.06% | 20.2억 달러 |
-| 53 | 모더나 | MRNA | $245.96 | -2.66% | 20.1억 달러 |
-| 54 | 제이피모간체이스 | JPM | $320.91 | -1.29% | 19.7억 달러 |
-| 55 | 넷플릭스 | NFLX | $59.78 | -0.7% | 19.6억 달러 |
-| 56 | P&G(프록터 & 갬블) | PG | $175.15 | +0.48% | 18.9억 달러 |
-| 57 | 뱅크오브아메리카 | BAC | $47.49 | -2.08% | 18.9억 달러 |
-| 58 | 월마트 | WMT | $126.04 | -0.47% | 18.8억 달러 |
-| 59 | 포티넷 | FTNT | $164.58 | +11.32% | 17.5억 달러 |
-| 60 | 바이오젠 | BIIB | $308.25 | +18.71% | 17.4억 달러 |
-| 61 | GE 에어로스페이스 | GE | $339.54 | +0.41% | 17.3억 달러 |
-| 62 | 앱러빈 | APP | $400.83 | -5.1% | 16.8억 달러 |
-| 63 | 엑슨모빌 홀딩스 | XOM | $161.37 | -1.04% | 16.5억 달러 |
-| 64 | 코히런트 | COHR | $270.04 | +3.61% | 16.5억 달러 |
-| 65 | 텍사스 인스트루먼트 | TXN | $294.63 | +3.43% | 16.3억 달러 |
-| 66 | 래티스 세미컨덕터 | LSCC | $143.97 | +18.09% | 16.2억 달러 |
-| 67 | 웨스턴 디지털 | WDC | $329.78 | +2.04% | 16.1억 달러 |
-| 68 | 마스터카드 | MA | $666.83 | -0.8% | 16.0억 달러 |
-| 69 | 월트 디즈니 | DIS | $129.95 | -1.07% | 16.0억 달러 |
-| 70 | 액센추어 | ACN | $249.7 | +6.06% | 15.7억 달러 |
-| 71 | 존슨앤드존슨 | JNJ | $264.38 | -1.18% | 15.3억 달러 |
-| 72 | 골드만삭스 | GS | $842.57 | -0.52% | 15.0억 달러 |
-| 73 | 데이터도그 | DDOG | $190.53 | +1.35% | 14.8억 달러 |
-| 74 | 써모 피셔 사이언티픽 | TMO | $694.51 | -1.14% | 14.8억 달러 |
-| 75 | 암 홀딩스 ADR | ARM | $179.63 | +3.34% | 14.7억 달러 |
-| 76 | NXP 세미콘덕터 | NXPI | $286.82 | +8.85% | 14.7억 달러 |
-| 77 | 퀄컴 | QCOM | $169.03 | +2.02% | 14.5억 달러 |
-| 78 | 애널로그 디바이시스 | ADI | $365.89 | +4.01% | 14.4억 달러 |
-| 79 | 옥타 | OKTA | $232.17 | +10.38% | 14.2억 달러 |
-| 80 | 맥도날드 | MCD | $281.0 | +0.86% | 13.9억 달러 |
-| 81 | 코카콜라 | KO | $94.85 | +0.29% | 13.8억 달러 |
-| 82 | 몽고DB | MDB | $260.02 | -4.01% | 13.7억 달러 |
-| 83 | KLA | KLAC | $154.29 | +4.99% | 13.2억 달러 |
-| 84 | 크레도 테크놀로지 그룹 홀딩 | CRDO | $113.55 | +0.47% | 13.0억 달러 |
-| 85 | 아이렌 | IREN | $16.3 | +0.25% | 12.8억 달러 |
-| 86 | 덱스컴 | DXCM | $71.54 | -15.92% | 12.7억 달러 |
-| 87 | 콴타 서비스 | PWR | $680.28 | +0.08% | 12.6억 달러 |
-| 88 | 우버 | UBER | $65.34 | -1.19% | 12.3억 달러 |
-| 89 | 세레브라스 시스템스 | CBRS | $128.03 | +4.69% | 11.7억 달러 |
-| 90 | 홈디포 | HD | $354.87 | +0.25% | 11.3억 달러 |
-| 91 | 애브비 | ABBV | $285.6 | -0.21% | 11.1억 달러 |
-| 92 | 써클 인터넷 그룹 | CRCL | $45.61 | -9.49% | 11.1억 달러 |
-| 93 | F5 | FFIV | $391.9 | +18.14% | 11.0억 달러 |
-| 94 | 셰브론 | CVX | $212.33 | -1.55% | 11.0억 달러 |
-| 95 | 모놀리식 파워 시스템즈 | MPWR | $1458.09 | +6.31% | 10.8억 달러 |
-| 96 | 머크 앤 코 | MRK | $142.75 | +0.02% | 10.5억 달러 |
-| 97 | 넷스코프 | NTSK | $37.03 | +30.76% | 10.5억 달러 |
-| 98 | CVS 헬스 | CVS | $85.31 | +1.32% | 10.3억 달러 |
-| 99 | 린드 | LIN | $528.14 | +1.26% | 10.1억 달러 |
-| 100 | 펩시코 | PEP | $139.51 | -1.32% | 10.1억 달러 |
+| 1 | 엔비디아 | NVDA | $141.85 | +0.01% | 193.2억 달러 |
+| 2 | 마이크론 테크놀로지 | MU | $746.26 | -1.81% | 176.1억 달러 |
+| 3 | 앤트로픽 | ANT | $154.16 | -1.84% | 141.4억 달러 |
+| 4 | 스페이스X | SPCX | $154.47 | -0.44% | 87.9억 달러 |
+| 5 | 테슬라 | TSLA | $385.83 | -1.95% | 82.5억 달러 |
+| 6 | 애플 | AAPL | $343.76 | -0.55% | 72.2억 달러 |
+| 7 | AMD(어드밴스드 마이크로 디바이시스) | AMD | $484.13 | +0.63% | 66.8억 달러 |
+| 8 | 메타 | META | $729.11 | -1.06% | 62.1억 달러 |
+| 9 | 샌디스크 | SNDK | $87.69 | +0.26% | 62.0억 달러 |
+| 10 | 브로드컴 | AVGO | $404.12 | +1.44% | 57.3억 달러 |
+| 11 | 아마존닷컴 | AMZN | $274.04 | -0.06% | 51.5억 달러 |
+| 12 | 마이크로소프트 | MSFT | $463.73 | -0.62% | 49.1억 달러 |
+| 13 | 알파벳 Class A | GOOGL | $290.16 | -0.94% | 46.9억 달러 |
+| 14 | 인텔 | INTC | $58.44 | +2.4% | 37.5억 달러 |
+| 15 | 알파벳 Class C | GOOG | $285.76 | -1.19% | 35.5억 달러 |
+| 16 | TSMC ADR | TSM | $348.03 | -0.02% | 27.7억 달러 |
+| 17 | 팔란티어 테크놀로지스 | PLTR | $206.82 | -0.64% | 23.0억 달러 |
+| 18 | ASML 홀딩 ADR | ASML | $1402.11 | +4.28% | 20.7억 달러 |
+| 19 | 모더나 | MRNA | $234.82 | -6.39% | 20.3억 달러 |
+| 20 | 코어위브 | CRWV | $57.79 | +1.3% | 18.6억 달러 |
+| 21 | SK하이닉스 ADR | SKHY | $121.48 | -2.37% | 18.3억 달러 |
+| 22 | 램 리서치 | LRCX | $185.93 | +3.84% | 17.0억 달러 |
+| 23 | 넷플릭스 | NFLX | $64.6 | -1.51% | 16.9억 달러 |
+| 24 | 어플라이드 머티어리얼즈 | AMAT | $303.99 | +2.17% | 16.9억 달러 |
+| 25 | 씨게이트 | STX | $606.51 | +0.91% | 16.6억 달러 |
+| 26 | 루멘텀 홀딩스 | LITE | $633.54 | +0.19% | 16.6억 달러 |
+| 27 | 마벨 테크놀로지 그룹 | MRVL | $161.91 | +0.81% | 16.4억 달러 |
+| 28 | 스트래티지 | MSTR | $63.6 | -3.49% | 16.2억 달러 |
+| 29 | 팔로 알토 네트웍스 | PANW | $500.11 | -0.17% | 16.1억 달러 |
+| 30 | 시스코 시스템즈 | CSCO | $132.2 | -0.77% | 16.0억 달러 |
+| 31 | 오라클 | ORCL | $117.53 | -2.09% | 15.6억 달러 |
+| 32 | 웨스턴 디지털 | WDC | $358.47 | -0.36% | 15.2억 달러 |
+| 33 | 비자 | V | $447.08 | -0.07% | 13.9억 달러 |
+| 34 | 델테크놀로지 | DELL | $357.59 | -3.28% | 13.9억 달러 |
+| 35 | 월마트 | WMT | $124.33 | -0.3% | 13.5억 달러 |
+| 36 | MP 머터리얼즈 | MP | $42.09 | +1.28% | 13.0억 달러 |
+| 37 | 쇼피파이 | SHOP | $175.07 | -2.73% | 12.7억 달러 |
+| 38 | 유나이티드헬스 그룹 | UNH | $355.21 | +1.39% | 12.4억 달러 |
+| 39 | 일라이 릴리 | LLY | $1346.15 | -0.27% | 12.1억 달러 |
+| 40 | 제이피모간체이스 | JPM | $311.42 | -0.03% | 12.0억 달러 |
+| 41 | 블룸 에너지 | BE | $214.14 | +0.81% | 12.0억 달러 |
+| 42 | 네비우스 그룹 | NBIS | $93.86 | -1.38% | 11.5억 달러 |
+| 43 | GE 버노바 | GEV | $816.09 | +0.29% | 11.5억 달러 |
+| 44 | 앱러빈 | APP | $499.06 | -1.3% | 11.4억 달러 |
+| 45 | 버크셔 해서웨이 Class B | BRK B | $589.25 | +0.24% | 10.9억 달러 |
+| 46 | 엑슨모빌 홀딩스 | XOM | $161.4 | +0.77% | 10.8억 달러 |
+| 47 | 셰브론 | CVX | $213.21 | +1.66% | 10.8억 달러 |
+| 48 | 세일즈포스 | CRM | $156.03 | -0.41% | 10.1억 달러 |
+| 49 | 크라우드 스트라이크 홀딩스 | CRWD | $259.28 | -0.14% | 10.1억 달러 |
+| 50 | GE 에어로스페이스 | GE | $359.23 | -0.12% | 10.0억 달러 |
+| 51 | 존슨앤드존슨 | JNJ | $259.13 | +0.53% | 9.8억 달러 |
+| 52 | USA 레어 어스 | USAR | $6.89 | +13.13% | 9.6억 달러 |
+| 53 | 아리스타 네트웍스 | ANET | $234.69 | +0.06% | 9.5억 달러 |
+| 54 | 아이렌 | IREN | $13.97 | +1.67% | 9.3억 달러 |
+| 55 | 마스터카드 | MA | $682.01 | -0.51% | 9.3억 달러 |
+| 56 | 우버 | UBER | $60.86 | -1.31% | 9.2억 달러 |
+| 57 | 캐터필러 | CAT | $586.31 | -0.42% | 9.2억 달러 |
+| 58 | 코히런트 | COHR | $252.0 | -2.1% | 9.1억 달러 |
+| 59 | 코스트코 홀세일 | COST | $1053.08 | +0.12% | 8.9억 달러 |
+| 60 | 텍사스 인스트루먼트 | TXN | $295.19 | +0.51% | 8.7억 달러 |
+| 61 | 서비스나우 | NOW | $79.62 | -0.8% | 8.7억 달러 |
+| 62 | 보잉 | BA | $161.74 | -0.3% | 8.4억 달러 |
+| 63 | 코카콜라 | KO | $94.86 | +0.84% | 8.4억 달러 |
+| 64 | 로빈후드 | HOOD | $73.83 | -3.67% | 8.2억 달러 |
+| 65 | 스노우플레이크 | SNOW | $302.31 | +1.29% | 8.0억 달러 |
+| 66 | 래티스 세미컨덕터 | LSCC | $180.11 | -2.85% | 8.0억 달러 |
+| 67 | KLA | KLAC | $141.76 | +2.28% | 8.0억 달러 |
+| 68 | 골드만삭스 | GS | $817.37 | -0.22% | 7.9억 달러 |
+| 69 | 월트 디즈니 | DIS | $135.3 | -0.71% | 7.9억 달러 |
+| 70 | 세레브라스 시스템스 | CBRS | $124.55 | -5.15% | 7.8억 달러 |
+| 71 | 애브비 | ABBV | $293.21 | +0.2% | 7.4억 달러 |
+| 72 | 뱅크오브아메리카 | BAC | $47.23 | -0.46% | 7.3억 달러 |
+| 73 | 알리바바 그룹 홀딩 ADR | BABA | $83.26 | -2.38% | 6.9억 달러 |
+| 74 | 퀄컴 | QCOM | $164.41 | -0.27% | 6.9억 달러 |
+| 75 | 로켓 랩 | RKLB | $54.2 | -3.96% | 6.8억 달러 |
+| 76 | 리제네론 파마슈티컬스 | REGN | $1040.0 | -0.91% | 6.8억 달러 |
+| 77 | 홈디포 | HD | $331.55 | -0.26% | 6.8억 달러 |
+| 78 | 길리어드 사이언시스 | GILD | $165.6 | +1.39% | 6.7억 달러 |
+| 79 | 버라이존 | VZ | $51.33 | +0.08% | 6.6억 달러 |
+| 80 | 코인베이스 글로벌 | COIN | $98.08 | -3.58% | 6.4억 달러 |
+| 81 | 애널로그 디바이시스 | ADI | $362.43 | +0.87% | 6.4억 달러 |
+| 82 | 나이키 | NKE | $33.69 | +1.2% | 6.3억 달러 |
+| 83 | 모놀리식 파워 시스템즈 | MPWR | $1444.68 | +0.66% | 6.3억 달러 |
+| 84 | 캐내디언 임페리얼 뱅크 오브 커머스 | CM | $105.07 | -0.56% | 6.2억 달러 |
+| 85 | 아이온큐 | IONQ | $29.57 | -4.67% | 6.2억 달러 |
+| 86 | P&G(프록터 & 갬블) | PG | $175.34 | -0.65% | 6.2억 달러 |
+| 87 | 발레로 에너지 | VLO | $366.07 | +0.15% | 6.1억 달러 |
+| 88 | 로얄 캐리비안 크루즈 | RCL | $302.33 | -2.3% | 6.1억 달러 |
+| 89 | 아메리칸 익스프레스 | AXP | $306.86 | +0.07% | 6.1억 달러 |
+| 90 | 맥도날드 | MCD | $287.81 | +0.27% | 6.0억 달러 |
+| 91 | IBM | IBM | $281.79 | -0.96% | 5.9억 달러 |
+| 92 | 펩시코 | PEP | $141.34 | -0.42% | 5.8억 달러 |
+| 93 | 어도비 | ADBE | $207.25 | -0.98% | 5.8억 달러 |
+| 94 | 인튜이트 | INTU | $279.92 | -1.58% | 5.8억 달러 |
+| 95 | 테라다인 | TER | $228.06 | +3.5% | 5.8억 달러 |
+| 96 | 클라우드플레어 | NET | $394.08 | -0.72% | 5.7억 달러 |
+| 97 | 써모 피셔 사이언티픽 | TMO | $727.25 | -0.14% | 5.7억 달러 |
+| 98 | 로블록스 | RBLX | $78.48 | +1.12% | 5.7억 달러 |
+| 99 | 시놉시스 | SNPS | $420.43 | -1.24% | 5.6억 달러 |
+| 100 | 유니티소프트웨어 | U | $53.79 | +0.56% | 5.6억 달러 |
 
 특징주 상승 이유 (관련 주요 뉴스)
 
-엔비디아 (NVDA) (-0.76%) | 거래대금: 397.2억 달러
-- [Stocks rise, bitcoin tumbles on encryption worries - Reuters](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/) [2026-12-03]
-- [Why Nvidia Stock Jumped Today - The Motley Fool](https://www.fool.com/investing/2026/12/01/why-nvidia-stock-jumped-today/) [2026-12-01]
-- [Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Motley Fool](https://www.fool.com/investing/2026/12/02/will-nvidia-stock-go-back-up-here-s-the-math-on-a-return-to-usd243/) [2026-12-02]
+마이크론 테크놀로지 (MU) (-1.81%) | 거래대금: 176.1억 달러
+- [Micron (MU) Stock $760: 7x Earnings on the 2028 Memory Fear - FinanceFeeds](https://financefeeds.com/micron-mu-stock-760-sunday-7x-earnings-2028-memory-fear-bull-806-bear-748/) [2026-12-26]
 
-마이크론 테크놀로지 (MU) (+5.78%) | 거래대금: 264.5억 달러
-- [Why Micron Stock Is Up Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-today-174002041.html) [2026-12-03]
-- [Why Micron Stock Is Up Today - Nasdaq](https://www.nasdaq.com/articles/why-micron-stock-today-3) [2026-12-03]
-- [Micron Stock: I'm Betting Big That History Repeats Itself (NASDAQ:MU) - Seeking Alpha](https://seekingalpha.com/article/4974098-micron-stock-im-betting-big-that-history-repeats-itself) [2026-12-02]
-- [Micron Stock (MU) Rises 5.8% After Goldman Sachs Note (Dec 3) - Gotrade](https://www.heygotrade.com/en/news/micron-mu-stock-news-december-4-2026/) [2026-12-04]
-- [MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/mu-stock-upgraded-goldman-sachs-122210348.html) [2026-12-03]
+앤트로픽 (ANT) (-1.84%) | 거래대금: 141.4억 달러
+- [Anthropic Stock $157: Record Close, Short Interest Up 79% - FinanceFeeds](https://financefeeds.com/anthropic-ant-stock-157-monday-record-close-short-interest-up-79-percent-bull-165-bear-135/) [2026-12-26]
+- [QQQ is up 0.4% today, on ANT stock price movement - Quiver Quantitative](https://www.quiverquant.com/news/QQQ+is+up+0.4%25+today%2C+on+ANT+stock+price+movement) [2026-12-25]
 
-앤트로픽 (ANT) (+8.28%) | 거래대금: 213.7억 달러
-- [Why Anthropic Stock Is Soaring Again - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-soaring-again-183502328.html) [2026-12-03]
-- [Why Anthropic Stock Is Soaring Again - Nasdaq](https://www.nasdaq.com/articles/why-anthropic-stock-soaring-again) [2026-12-03]
-- [Why Anthropic Stock Is Up Today - The Motley Fool](https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/) [2026-11-30]
-- [Why Anthropic Stock Is Up Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-today-181502478.html) [2026-11-30]
-- [Anthropic Stock Jumps: What's Going On? - Benzinga](https://www.benzinga.com/trading-ideas/movers/26/11/63709242/anthropic-stock-jumps-whats-going-on) [2026-11-30]
+샌디스크 (SNDK) (+0.26%) | 거래대금: 62.0억 달러
+- [SanDisk (SNDK) Stock $87: Four Target Cuts in December - FinanceFeeds](https://financefeeds.com/sandisk-sndk-stock-87-sunday-three-target-cuts-in-december-bull-92-bear-82/) [2026-12-28]
 
-AMD(어드밴스드 마이크로 디바이시스) (AMD) (+7.14%) | 거래대금: 136.6억 달러
-- [Why AMD Stock Is Up Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-amd-stock-today-183501085.html) [2026-12-01]
-- [Why AMD Stock Is Up Today - The Motley Fool](https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/) [2026-12-01]
-- [AMD Had a Negative November but It's Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year? - 24/7 Wall St.](https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/) [2026-12-01]
-- [AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/amd-had-negative-november-8-180735422.html) [2026-12-01]
-- [Why Is AMD Stock Up Today? Shares Jump 7.35% to $459.23 as AI Chip Stocks Rebound From November Rout - Around Prague](https://aroundprague.cz/en/news/us/why-is-amd-stock-up-today-shares-jump-7-35-to-459-23-as-ai-chip-stocks-rebound) [2026-12-01]
+팔란티어 테크놀로지스 (PLTR) (-0.64%) | 거래대금: 23.0억 달러
+- [Why Is Palantir Stock Up? PLTR Rises 0.2% to $208.16 (Dec 24) - Gotrade](https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-25-2026/) [2026-12-28]
 
-애플 (AAPL) (-1.17%) | 거래대금: 116.2억 달러
-- [Apple Stock Is Up 5 Months Straight. Time to Take Profits? - 24/7 Wall St.](https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/) [2026-12-02]
+셰브론 (CVX) (+1.66%) | 거래대금: 10.8억 달러
+- [XOM, CVX Are Already Up More Than 25% This Year — One Analyst Thinks There's Still More To Come For Big Oil - Stocktwits](https://stocktwits.com/news-articles/markets/equity/xom-cvx-are-already-up-more-than-25-this-year-one-analyst-thinks-there-s-still-more-to-come-for-big-oil/cZZY8xAR7y7) [2026-12-27]
 
-테슬라 (TSLA) (+0.04%) | 거래대금: 106.4억 달러
-- [Why is Tesla stock up today? TSLA gets bump after new details of possible SpaceX merger - Fast Company](https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk) [2026-11-30]
-- [Tesla Stock Premarket: TSLA Edges Up To $415 - Coinpedia](https://coinpedia.org/crypto-live-news/tesla-stock-premarket-tsla-edges-up-to-415/) [2026-12-01]
-- [Tesla (NASDAQ:TSLA) Stock Edges Higher Pre-Market Today as SpaceX Merger Reports Keep Shares Near Recent Highs - kalkine.com](https://kalkine.com/news/consumer/tesla-nasdaqtsla-stock-edges-higher-pre-market-today-as-spacex-merger-reports-keep-shares-near-recent-highs) [2026-12-01]
-
-스페이스X (SPCX) (-0.81%) | 거래대금: 95.9억 달러
-- [Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK](https://uk.finance.yahoo.com/quote/SPCX/) [2026-12-02]
-- [Why is Tesla stock up today? TSLA gets bump after new details of possible SpaceX merger - Fast Company](https://www.fastcompany.com/91649729/tesla-stock-tsla-today-spacex-merger-new-details-elon-musk) [2026-11-30]
-- [Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://ca.finance.yahoo.com/quote/SPCX/) [2026-12-02]
-- [SpaceX (NASDAQ:SPCX) Stock Rises Pre-Market Today as Nvidia Space-Computing Link and Tesla Merger Reports Draw Focus - kalkine.com](https://kalkine.com/news/industrials/spacex-nasdaqspcx-stock-rises-pre-market-today-as-nvidia-space-computing-link-and-tesla-merger-reports-draw-focus) [2026-12-01]
-
-팔로 알토 네트웍스 (PANW) (+14.17%) | 거래대금: 93.0억 달러
-- [Why Is Palo Alto Networks Stock Surging Today? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-palo-alto-networks-stock-115135321.html) [2026-12-03]
-- [QQQ is up 0.7% today, on PANW stock price movement - Quiver Quantitative](https://www.quiverquant.com/news/QQQ+is+up+0.7%25+today%2C+on+PANW+stock+price+movement) [2026-12-03]
-- [Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-short-panw-062233759.html) [2026-12-02]
-- [Palo Alto Networks Inc Stock (PANW) Opened Up by 14.68% on Dec 3: What Investors Need To Know - TradingKey](https://www.tradingkey.com/news/market-movers/262333487-market-movers-panw-20261203) [2026-12-03]
-
-아마존닷컴 (AMZN) (-1.41%) | 거래대금: 89.8억 달러
-- [AMZN: Amazon Stock on the Move as Record Holiday Spending Sets Up Big Cyber Monday - TradingView](https://www.tradingview.com/news/tradingview:ee3620251094b:0-amzn-amazon-stock-on-the-move-as-record-holiday-spending-sets-up-big-cyber-monday/) [2026-11-30]
-
-알파벳 Class A (GOOGL) (+0.03%) | 거래대금: 80.8억 달러
-- [Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout) - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-popped-today-194251213.html) [2026-11-30]
-- [Why Is Google Stock Up Today? Alphabet Jumps 5.4% as Musk Says Google Wants More SpaceX Compute - Around Prague](https://aroundprague.cz/en/news/us/why-is-google-stock-up-today-alphabet-jumps-5-4-as-musk-says-google-wants-more) [2026-11-30]
-- [Why Alphabet (GOOG) Stock Is Up Today - Quiver Quantitative](https://www.quiverquant.com/news/Why+Alphabet+%28GOOG%29+Stock+Is+Up+Today) [2026-11-30]
-- [Google stock jumps amid plan to make Search a 'personal knowledge agent' - Yahoo Finance](https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html) [2026-11-30]
-
-스트래티지 (MSTR) (-15.49%) | 거래대금: 68.7억 달러
-- [Why Is MSTR Stock Down Today? Strategy Shares Drop 11.5% to $74.30 as Bitcoin Falls Toward $52,000 - Around Prague](https://aroundprague.cz/en/news/us/why-is-mstr-stock-down-today-strategy-shares-drop-11-5-to-74-30-as-bitcoin) [2026-12-03]
-- [Why Is MSTR Stock Up Today? Strategy Jumps 8% to $86.05 as MSCI Index Selling Ends and Bitcoin Rebounds - Around Prague](https://aroundprague.cz/en/news/us/why-is-mstr-stock-up-today-strategy-jumps-8-to-86-05-as-msci-index-selling-ends) [2026-12-01]
-
-인텔 (INTC) (+4.23%) | 거래대금: 63.2억 달러
-- [Why Is Intel Stock Dropping Today? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-intel-stock-dropping-today-190302822.html) [2026-12-02]
-- [AMD Had a Negative November but It's Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year? - 24/7 Wall St.](https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/) [2026-12-01]
-
-크라우드 스트라이크 홀딩스 (CRWD) (+13.53%) | 거래대금: 62.4억 달러
-- [CrowdStrike (NASDAQ:CRWD) Stock Jumps 8% Pre-Market Today as Cybersecurity Names Rally on an Encryption Warning - kalkine.com](https://kalkine.com/news/technology/crowdstrike-nasdaqcrwd-stock-jumps-8-pre-market-today-as-cybersecurity-names-rally-on-an-encryption-warning) [2026-12-03]
-- [Why Is CrowdStrike Stock Up Today? Shares Jump 16% to $277.60 as NSA Encryption Warning Lifts Cybersecurity Stocks - Around Prague](https://aroundprague.cz/en/news/us/why-is-crowdstrike-stock-up-today-shares-jump-16-to-277-60-as-nsa-encryption) [2026-12-03]
-- [CrowdStrike Holdings Inc Stock (CRWD) Opened Up by 12.71% on Dec 3: A Full Analysis - TradingKey](https://www.tradingkey.com/news/market-movers/262333490-market-movers-crwd-20261203) [2026-12-03]
-- [SPY is up 0.4% today, on CRWD stock price movement - Quiver Quantitative](https://www.quiverquant.com/news/SPY+is+up+0.4%25+today%2C+on+CRWD+stock+price+movement) [2026-11-30]
-
-마벨 테크놀로지 그룹 (MRVL) (+4.89%) | 거래대금: 58.3억 달러
-- [Why Marvell Stock Is Up Today - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-marvell-stock-today-185002252.html) [2026-12-01]
-- [Here’s How Much Marvell Stock Is Expected to Move After Earnings - Investopedia](https://www.investopedia.com/how-much-marvell-stock-is-expected-to-move-after-earnings-mrvl-lite-12291786) [2026-12-01]
-- [Marvell Technology Inc Stock (MRVL) Moved Up by 5.37% on Dec 3: Facts Behind the Movement - TradingKey](https://www.tradingkey.com/news/market-movers/262333844-market-movers-mrvl-20261203) [2026-12-03]
-
-브로드컴 (AVGO) (+1.09%) | 거래대금: 56.8억 달러
-- [Why Is Broadcom Stock Up Today? Shares Jump 5.13% to $328.38 After Morgan Stanley Names It Top Chip Pick - Around Prague](https://aroundprague.cz/en/news/us/why-is-broadcom-stock-up-today-shares-jump-5-13-to-328-38-after-morgan-stanley) [2026-11-30]
-- [VOO is up 0.9% today, on AVGO stock price movement - Quiver Quantitative](https://www.quiverquant.com/news/VOO+is+up+0.9%25+today%2C+on+AVGO+stock+price+movement) [2026-12-01]
-
-스노우플레이크 (SNOW) (-5.07%) | 거래대금: 49.1억 달러
-- [Why Snowflake stock is up today - The Globe and Mail](https://www.theglobeandmail.com/investing/markets/stocks/SNOW/pressreleases/9060673/why-snowflake-stock-is-up-today/) [2026-11-30]
-- [Snowflake Inc Stock (SNOW) Moved Up by 3.19% on Dec 1: A Full Analysis - TradingKey](https://www.tradingkey.com/news/market-movers/262330046-market-movers-snow-20261201) [2026-12-01]
-
-세일즈포스 (CRM) (-4.93%) | 거래대금: 44.4억 달러
-- [META_TITLE_QUOTE - Yahoo Finance](https://finance.yahoo.com/quote/CRM/) [2026-12-03]
-
-클라우드플레어 (NET) (+13.23%) | 거래대금: 37.4억 달러
-- [Cloudflare Inc Stock (NET) Moved Up by 15.78% on Dec 3: A Full Analysis - TradingKey](https://www.tradingkey.com/news/market-movers/262333845-market-movers-net-20261203) [2026-12-03]
-
-시스코 시스템즈 (CSCO) (+7.51%) | 거래대금: 37.2억 달러
-- [Why is Cisco Systems stock surging today? - Investing.com](https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-today-93CH-5064885) [2026-12-03]
-- [CSCO Stock Quote Price and Forecast - CNN](https://www.cnn.com/markets/stocks/CSCO) [2026-12-02]
-- [Cisco Stock Gains After NSA Pushes Post-Quantum Security Shift - Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/63843183/cisco-stock-gains-after-nsa-pushes-post-quantum-security-shift) [2026-12-03]
-
-IBM (IBM) (+8.71%) | 거래대금: 37.0억 달러
-- [Why Is IBM Stock Surging Today? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-ibm-stock-surging-today-114945310.html) [2026-12-03]
-- [IBM shares are up on the encryption fears. Why Big Blue could be a winner here - CNBC](https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html) [2026-12-03]
-- [IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December? - 24/7 Wall St.](https://247wallst.com/investing/2026/12/03/ibm-jumps-7-on-encryption-jitters-can-ibm-stock-break-above-300-in-december/) [2026-12-03]
-- [IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/ibm-jumps-7-encryption-jitters-155449151.html) [2026-12-03]
-
-네비우스 그룹 (NBIS) (+12.25%) | 거래대금: 34.3억 달러
-- [Nebius Group Stock Is Surging Thursday: What's Going On? - Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/63838066/nebius-group-stock-is-surging-thursday-whats-going-on) [2026-12-03]
-- [Nebius Group Tokenized Stock (Robinhood) Price (NBIS/USD) Today | Live Price, Market Cap & Chart - Binance](https://www.binance.com/en/price/nebius-group-tokenized-stock-robinhood) [2026-12-01]
-
-아이온큐 (IONQ) (+20.32%) | 거래대금: 27.4억 달러
-- [Why Is IonQ Stock Surging Today? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-surging-today-115848935.html) [2026-12-03]
-- [Why IonQ Quantum Stock Popped Today - The Motley Fool](https://www.fool.com/investing/2026/12/03/why-ionq-quantum-stock-popped-today/) [2026-12-03]
-- [IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50? - 24/7 Wall St.](https://247wallst.com/investing/2026/12/03/ionq-is-up-46-in-a-week-can-ionq-stock-get-back-to-50/) [2026-12-03]
-- [Why IonQ Quantum Stock Popped Today - The Globe and Mail](https://www.theglobeandmail.com/investing/markets/stocks/ANT/pressreleases/9125416/why-ionq-quantum-stock-popped-today/) [2026-12-03]
-- [IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/ionq-46-week-ionq-stock-192555969.html) [2026-12-03]
-
-SK하이닉스 ADR (SKHY) (+6.88%) | 거래대금: 24.9억 달러
-- [symbol__ Stock Quote Price and Forecast - CNN](https://www.cnn.com/markets/stocks/SKHY) [2026-12-02]
-
-지스케일러 (ZS) (+14.27%) | 거래대금: 21.0억 달러
-- [Zscaler Inc Stock (ZS) Closed Up by 14.27% on Dec 3: A Full Analysis - TradingKey](https://www.tradingkey.com/news/market-movers/262334011-market-movers-zs-20261203) [2026-12-03]
-
-포티넷 (FTNT) (+11.32%) | 거래대금: 17.5억 달러
-- [Why Is Fortinet Stock Surging Today? - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html) [2026-12-03]
-- [Fortinet Inc Stock (FTNT) Moved Up by 3.51% on Nov 30: Facts Behind the Movement - TradingKey](https://www.tradingkey.com/news/market-movers/262328274-market-movers-ftnt-20261130) [2026-11-30]
-
-바이오젠 (BIIB) (+18.71%) | 거래대금: 17.4억 달러
-- [Gap-Up and Gap-Down Stocks: Today's Session Movers - ChartMill](https://www.chartmill.com/news/XYZ/Chartmill-59470-Gap-Up-and-Gap-Down-Stocks-Todays-Session-Movers) [2026-12-03]
-- [Biogen Inc Stock (BIIB) Closed Up by 18.71% on Dec 3: Key Drivers Unveiled - TradingKey](https://www.tradingkey.com/news/market-movers/262334012-market-movers-biib-20261203) [2026-12-03]
-- [Biogen Soars 15% on Skin Lupus Win Despite Systemic Misses: Investigator Sees Potential to “Transform the Treatment” - TIKR.com](https://www.tikr.com/blog/biogen-soars-15-on-skin-lupus-win-despite-systemic-misses-investigator-sees-potential-to-transform-the-treatment) [2026-12-03]
-
-NXP 세미콘덕터 (NXPI) (+8.85%) | 거래대금: 14.7억 달러
-- [NXP Semiconductors NV Stock (NXPI) Moved Up by 7.39% on Dec 3: What Signal Does It Send? - TradingKey](https://www.tradingkey.com/news/market-movers/262333900-market-movers-nxpi-20261203) [2026-12-03]
-
-F5 (FFIV) (+18.14%) | 거래대금: 11.0억 달러
-- [F5 shares surge 16% amid post-quantum security push (FFIV:NASDAQ) - Seeking Alpha](https://seekingalpha.com/news/4679173-f5-shares-surge-16-amid-post-quantum-security-push) [2026-12-03]
-- [Gap-Up and Gap-Down Stocks: Today's Session Movers - ChartMill](https://www.chartmill.com/news/XYZ/Chartmill-59470-Gap-Up-and-Gap-Down-Stocks-Todays-Session-Movers) [2026-12-03]
-
-모놀리식 파워 시스템즈 (MPWR) (+6.31%) | 거래대금: 10.8억 달러
-- [Monolithic Power Systems Inc Stock (MPWR) Moved Up by 5.60% on Dec 3: Facts Behind the Movement - TradingKey](https://www.tradingkey.com/news/market-movers/262333965-market-movers-mpwr-20261203) [2026-12-03]
-- [MPWR jumps as chip stocks rally and investors lean on strong MPS growth outlook - Quiver Quantitative](https://www.quiverquant.com/news/MPWR+jumps+as+chip+stocks+rally+and+investors+lean+on+strong+MPS+growth+outlook) [2026-12-01]
-
-넷스코프 (NTSK) (+30.76%) | 거래대금: 10.5억 달러
-- [Netskope (NasdaqGS:NTSK) Stock Forecast & Analyst Predictions - Simply Wall St](https://simplywall.st/stocks/us/software/nasdaq-ntsk/netskope/future) [2026-12-01]
-- [Netskope (NTSK) Stock May Trade At A Premium Despite Its 69% Run - Simply Wall St](https://simplywall.st/stocks/us/software/nasdaq-ntsk/netskope/news/netskope-ntsk-stock-may-trade-at-a-premium-despite-its-69-ru) [2026-11-30]
+아이렌 (IREN) (+1.67%) | 거래대금: 9.3억 달러
+- [IREN Limited (xIREN) Stock Price Today | Live Chart & Quote - OKX](https://www.okx.com/stock/iren-limited-xiren) [2026-12-25]
 
 ---
+
+마감시황
+
+1. Stocks fall to start holiday-shortened week as tech names face pressure
+
+The Nasdaq Composite
+ fell on Monday as investors moved out of key technology stocks.
+
+The tech-heavy index eased 0.4%, while the S&P 500
+ slipped 0.2%. The Dow Jones Industrial Average
+ traded down 57 points, or 0.1%.
+
+Some semiconductor names saw losses yet again, with names like Micron Technology
+ and Qualcomm
+ lower.
+
+This comes after chip stocks slipped last week after Congress passed legislation to tighten restrictions on exports of advanced chips to China, a move that was revved up by a scandal surrounding Nvidia
+ CEO Jensen Huang. President Donald Trump said he would not sign the bill into law on Sunday night after suggesting on Thursday that he would.
+
+“I think Jensen Huang’s indiscretions were a tipping point for the industry,” said Robert Conzo, CEO at The Wealth Alliance. “I think, in the short run, what you’re going to see is a retrenching of this trade, of these companies, and a relook at the valuations.”
+
+To be sure, Conzo doesn’t believe the artificial intelligence trade is dead by any means, as he emphasized that the technology is “here to stay.”
+
+Other tech stocks such as Tesla
+ and Oracle
+ fell as well, with both dropping 2%. Meta Platforms
+ and Alphabet
+ declined around 1%.
+
+Geopolitical tensions also weighed on sentiment as the final trading week of the year gets underway. That’s after the U.S. launched a precision strike against Cuba.
+
+Brent crude oil futures erased earlier gains, and gold fell 1%. Additionally, bitcoin was trading down around 3%. The U.S. dollar, meanwhile, traded 0.3% higher as investors turned to the U.S. currency for safety.
+
+U.S. stocks rose Thursday in a shortened Christmas Eve session. The S&P 500 rose 0.7%, while the Nasdaq gained 0.6%. The Dow closed more than 400 points, or about 0.9%, higher.
+
+The Santa Claus rally window began on Thursday and spans the final five trading days of the year and the first two in January. While the Santa rally has failed to occur in the last three years, the S&P 500 has gained more than 1% on average during these seven sessions since 1950, according to the “Stock Trader’s Almanac.”
+
+2. Major Indexes Decline to Start Holiday-Shortened Week After U.S. Launches Strikes Against Cuba
+
+Stocks are losing ground to start the final week of the year, as investors digest news of U.S. strikes against Cuba.
+
+The tech-heavy Nasdaq Composite was recently down 0.4%, while the Dow Jones Industrial Average and the S&P 500 declined 0.1% and 0.2%, respectively. Stocks are coming off of two consecutive weeks of gains that have put the S&P 500 and the Nasdaq Composite up more than 8% for 2026, and the Dow up about 5%, after each of the major indexes were near flat for the year less than two weeks ago.
+
+President Trump announced overnight that the U.S. had launched a “precision strike” on Cuba that was designed to “eliminate its offensive drone and missile program.”
+1
+ The president, who said the strike on the the Port of Havana was “completely successful,” told media outlets that further strikes could be possible if Cuba retaliates or if diplomatic talks fail.
+
+Oil prices briefly spiked on the news before turning lower—WTI oil futures were down 1% recently at $80.15 per barrel, after jumping above $82 overnight—while stocks remained under pressure, as market participants assess the potential impact of heightened geopolitical tensions.
+
+Shares of the world’s largest tech companies are mostly lower to start the week, led by a 2.5% decline for Tesla (TSLA). Alphabet (GOOGL), Anthropic (ANT) and Meta Platforms (META) were each down more than 1%, while Amazon (AMZN), Apple (AAPL), Microsoft (MSFT) and SpaceX (SPCX) also lost ground.
+
+Shares of Nvidia (NVDA), the chipmaker at the center of the global AI boom, were hovering near unchanged recently, recovering from losses earlier in the session. Other semiconductor stocks were mixed, as Micron (MU) fell more than 2% and Advanced Micro Devices (AMD) dropped 1%, while ASML Holding (ASML) and Lam Research (LRCX) both rose roughly 3%, and Broadcom (AVGO) and Intel (INTC) added about 1%.
+
+Among other AI investor favorites, shares of major server makers Super Micro Computer (SMCI) and Dell Technologies (DELL) each tumbled nearly 4%.
+
+Crypto-related stocks are also in the red today, tracking a decline in the price of bitcoin. Shares of bitcoin treasury company Strategy (MSTR) and crypto exchange Coinbase Global (COIN) were each down more than 3%. Bitcoin was trading at $48,700, down from weekend highs above $50,000 but up from an overnight low of around $47,700.
+
+In other markets, gold futures were down 1.2% at around $3,605 an ounce recently, while the yield on the 10-year Treasury note, which affects interest rates on all sorts of loans, ticked higher to 5.04%.
 

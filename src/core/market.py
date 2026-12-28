@@ -115,31 +115,48 @@ def get_dynamic_tickers() -> tuple[list, dict]:
         return TOP_TICKERS, {}
 
 def fetch_ticker_data(t: yf.Ticker):
-    """fast_info를 최우선으로 시도하고, Rate Limit (429) 발생 시 history(period='2d')로 차단을 우회하여 수집합니다."""
+    """fast_info를 최우선으로 시도하고, NaN/누락/Rate Limit (429) 발생 시 history(period='5d')로 안전하게 폴백합니다."""
+    def _is_valid_num(val) -> bool:
+        try:
+            return val is not None and not pd.isna(val) and float(val) > 0
+        except (TypeError, ValueError):
+            return False
+
     lp, pc, vol = None, None, None
     try:
         fi = t.fast_info
-        lp = fi.last_price
-        pc = getattr(fi, 'regular_market_previous_close', None) or fi.previous_close
-        vol = fi.last_volume
+        raw_lp = getattr(fi, 'last_price', None)
+        raw_rm_pc = getattr(fi, 'regular_market_previous_close', None)
+        raw_pc = getattr(fi, 'previous_close', None)
+        raw_vol = getattr(fi, 'last_volume', None)
+
+        lp = float(raw_lp) if _is_valid_num(raw_lp) else None
+        if _is_valid_num(raw_rm_pc):
+            pc = float(raw_rm_pc)
+        elif _is_valid_num(raw_pc):
+            pc = float(raw_pc)
+        vol = float(raw_vol) if raw_vol is not None and not pd.isna(raw_vol) else None
     except Exception:
         pass
 
-    if lp is None or pc is None:
+    if not _is_valid_num(lp) or not _is_valid_num(pc):
         try:
-            hist = t.history(period="2d")
-            if len(hist) >= 2:
-                pc = float(hist['Close'].iloc[-2])
-                lp = float(hist['Close'].iloc[-1])
-                vol = float(hist['Volume'].iloc[-1])
-            elif len(hist) == 1:
-                lp = float(hist['Close'].iloc[-1])
+            hist = t.history(period="5d")
+            valid_closes = hist['Close'].dropna() if not hist.empty and 'Close' in hist else pd.Series(dtype=float)
+            if len(valid_closes) >= 2:
+                pc = float(valid_closes.iloc[-2])
+                lp = float(valid_closes.iloc[-1])
+                if 'Volume' in hist and not pd.isna(hist['Volume'].iloc[-1]):
+                    vol = float(hist['Volume'].iloc[-1])
+            elif len(valid_closes) == 1:
+                lp = float(valid_closes.iloc[-1])
                 pc = lp
-                vol = float(hist['Volume'].iloc[-1])
+                if 'Volume' in hist and not pd.isna(hist['Volume'].iloc[-1]):
+                    vol = float(hist['Volume'].iloc[-1])
         except Exception:
             pass
 
-    if lp is not None and pc is not None and pc > 0:
+    if _is_valid_num(lp) and _is_valid_num(pc):
         cp = ((lp - pc) / pc) * 100
         return lp, pc, cp, vol
     return None, None, None, None
